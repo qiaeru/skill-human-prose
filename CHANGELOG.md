@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-02
+
 ### Added
 
 - New tells in both languages: "the part" standing in for the thing ("The hard part is X"), a subject held back for a reveal ("There's one thing slowing releases: manual QA."), an infomercial tease ("But that's not all"), a concession that names no exception ("While every team is different"), a debate the text never shows ("has shaped discussions about X, Y, and Z"), a preamble that calls the subject minor before claiming it matters, and a record staged as proof ("his website identifies him as").
