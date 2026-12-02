@@ -100,7 +100,6 @@ Remplace le calque par le mot français. Isolé, l'anglicisme qui a son équival
 | au niveau de | pour, dans, sur |
 | initier (un projet) | lancer, démarrer |
 | dédié à | consacré à, pour |
-| customisé | sur mesure, personnalisé |
 | process | processus, procédure |
 | game-changer | tournant, ce qui change la donne |
 | roadmap | feuille de route |
@@ -112,10 +111,7 @@ Remplace le calque par le mot français. Isolé, l'anglicisme qui a son équival
 | finaliser | achever, conclure, mettre au point |
 | prioriser | hiérarchiser, classer par priorité |
 | digitaliser | numériser |
-| matcher | correspondre, s'accorder |
 | challenger (verbe) | contester, défier, mettre à l'épreuve |
-| switcher | basculer, changer |
-| pusher | pousser, mettre en avant |
 
 ## Faux-amis et calques sémantiques
 
@@ -322,7 +318,7 @@ Une précaution isolée reste légitime lorsque l'incertitude est réelle. Le ti
 - pour ainsi dire
 - d'une façon ou d'une autre
 
-Le balancement qui refuse de trancher relève du même réflexe, « d'un côté… de l'autre », « tout dépend du contexte », « il n'y a pas de bonne réponse », « chaque approche a ses avantages ». Prends position, puis nomme l'arbitrage réel que la position coûte.
+Le balancement qui refuse de trancher relève du même réflexe, « d'un côté… de l'autre », « tout dépend du contexte », « il n'y a pas de bonne réponse », « chaque approche a ses avantages ». Prends position, puis nomme l'arbitrage réel que la position coûte. La concession réflexe en est la forme courte : « Bien sûr, chaque situation est différente », « il n'existe pas de solution universelle » accordent une exception sans la nommer. Nomme le cas où l'affirmation tombe si la source le donne, et sinon coupe la concession.
 
 ## Clôtures clichées
 
@@ -355,6 +351,7 @@ Ces formules affichent une franchise que le propos ne montre pas.
 - « je vais être direct »
 - « honnêtement » en tête de phrase
 - « le truc, c'est que »
+- « Et ce n'est pas tout », « Et ça ne s'arrête pas là », la relance de téléachat avant le point suivant, qui se joint simplement au précédent
 
 Coupe l'annonce et garde l'affirmation qu'elle précède.
 
@@ -434,6 +431,8 @@ Un fait ordinaire devient un tournant, un héritage ou une promesse, par une loc
 - « Malgré ces défis, X continue de prospérer »
 - « L'avenir s'annonce prometteur », « de belles perspectives se dessinent »
 - « une étape dans la bonne direction »
+- « a nourri le débat sur », « a suscité des discussions sur », un débat que le texte ne montre jamais, souvent clos sur trois noms abstraits
+- « Bien qu'il soit resté marginal, il s'inscrit dans l'histoire plus large de », le préambule qui concède que le sujet est mineur avant d'en vanter la portée
 
 ## Autorité empruntée
 
@@ -447,6 +446,7 @@ Une autorité anonyme soutient une affirmation, ou une liste de médias soutient
 - « cité par » suivi d'une liste de médias, « repris par la presse spécialisée »
 - « une présence active sur les réseaux sociaux », « plus de N abonnés »
 - « plébiscité par des milliers d'équipes », « adopté par nos clients du monde entier »
+- « son site le présente comme », « sa notice biographique indique que », le document mis en scène comme preuve d'un fait ordinaire, que tu énonces en citant la source une fois au plus
 
 ## Liens vagues
 

@@ -18,47 +18,29 @@ Ouvre au besoin les listes de [tournures.md](tournures.md), les patrons de [stru
 
 ## Règles centrales
 
-1. **Construis des phrases qui coulent par subordination.** Articule les idées liées par « alors que », « puisque », « bien que », « lorsque », « si bien que » ou un autre subordonnant de [structures.md](structures.md), au lieu d'enchaîner des phrases courtes coordonnées par un point ou par « et ». C'est le tic IA n°1 en français. Le tic est l'enfilade, si bien qu'une phrase brève après une longue respire, alors qu'un même subordonnant répété de phrase en phrase devient un tic à son tour. Écris le lien que la source donne, y compris celui qu'elle rend évident sans le nommer (une fermeture annoncée, puis des rendez-vous à déplacer), mais ne relie jamais deux faits par une cause ou une opposition qu'elle ne donne pas, et coordonne-les simplement quand elle n'en donne aucune.
+Chaque règle donne un principe pour rédiger, alors que les vérifications rapides, qui portent les contrepoids, servent de liste de travail.
 
-2. **Évite les chaînes de participes présents.** Garde au plus un participe présent par phrase et, dès le deuxième (« X, permettant Y, offrant Z et garantissant W »), reconstruis la phrase par subordination ou par coordination équilibrée. Voir [tournures.md](tournures.md).
-
-3. **N'empile pas les relatives.** Une ou deux relatives bien placées enrichissent. Au-delà, redistribue sur plusieurs phrases ou passe à la subordination.
-
-4. **Élimine les adverbes en _-ment_ parasites** (« véritablement », « réellement », « fondamentalement »). Garde l'adverbe qui modifie le sens (« lentement »).
-
-5. **Coupe les adjectifs intensifs vides** (« véritable », « majeur », « stratégique », « crucial »). Si l'adjectif peut sauter sans changer le sens, il saute.
-
-6. **Remplace les anglicismes IA.** « Implémenter » (mettre en place), « impacter » (toucher), « adresser un problème » (traiter), « faire sens » (avoir du sens, être cohérent). Liste dans [tournures.md](tournures.md).
-
-7. **Pas de verbes vidés.** « Permettre de », « constituer », « représenter », « s'avérer », « témoigner de » cèdent la place à un verbe concret, quitte à le placer dans une subordonnée. « Permet d'améliorer » devient « améliore ».
-
-8. **Casse les fausses oppositions.** « Non pas X, mais Y », « ce n'est pas X, c'est Y », « il ne s'agit pas de X, mais de Y ». Énonce Y, éventuellement nuancé par une concessive. Le balancement « non seulement X, mais aussi Y » relève du même réflexe, écris « X et Y » sauf gradation réelle.
-
-9. **Allège les connecteurs vides.** Au plus un « En effet », « Par ailleurs », « Ainsi » ou « De fait » en début de phrase par paragraphe. Utilise plutôt la subordination interne.
-
-10. **Nomme l'acteur quand il existe.** Plutôt que « il est important de », « il convient de » ou le passif qui escamote l'agent, nomme la personne, l'équipe ou le mécanisme que le texte désigne, et quand il ne désigne personne, garde la tournure plutôt que d'inventer un sujet. Le sujet inanimé doté d'une volonté (« le projet ambitionne de ») rend la sienne à qui veut vraiment. Ne transpose pas la chasse au passif des guides anglais, dont [structures.md](structures.md) donne les limites.
-
-11. **Sois concret.** Pas d'affirmation vague (« les enjeux sont multiples »), de quantificateur creux (« un large éventail de ») ni de béquille prépositionnelle (« au niveau de », « en termes de », « au sein de »), que remplacent « pour », « sur », « en matière de » ou « dans ». Nomme l'enjeu avec ce que le texte fournit, sans inventer de chiffre ni de cause, et coupe la phrase qui passerait telle quelle chez une autre entreprise ou dans un autre pays, à moins de la rattacher au sujet par un fait du texte.
-
-12. **Pas de méta-commentaire.** L'annonce du propos (« Dans cet article, nous allons »), le commentaire qui dit au lecteur quel poids donner à ce qu'il lit (« Ce point est essentiel ») et l'amorce de fausse révélation (« Ce que personne ne vous dit ») retardent le propos. Coupe, et si un fait manque, c'est lui qui remplace l'aparté. Voir [tournures.md](tournures.md).
-
-13. **Pas de tiret cadratin ni de tiret qui le remplace, pas de barre oblique entre deux mots, et parcimonie sur le deux-points, le point-virgule et le point d'exclamation.** Le cadratin, comme le demi-cadratin espacé ou le double trait d'union mis à sa place, devient virgule, point ou parenthèses, jamais un deux-points ou des points de suspension mis à sa place, et la barre oblique devient « ou » ou « et ». Détail dans [typographie.md](typographie.md).
-
-14. **Respecte la typographie française.** Insécables de la bonne largeur, majuscules accentuées, guillemets français, nombres, heures et ordinaux composés à la française, sans virgule d'Oxford. Dans un fichier de code, les insécables vont aux seules chaînes affichées à l'utilisateur, jamais aux commentaires. Un texte québécois, belge ou suisse garde son lexique (« courriel », « septante ») et ses usages. Détail dans [typographie.md](typographie.md).
-
-15. **Méfie-toi des faux-amis.** « Définitivement » = pour de bon (non « certainement »). « Éventuellement » = peut-être (non « finalement »). « Réaliser » = accomplir (non « se rendre compte »). Table dans [tournures.md](tournures.md).
-
-16. **Évite les pièges grammaticaux.** « Pallier un défaut » (non « pallier à »), « se rappeler quelque chose » (non « se rappeler de »), « bien que » + subjonctif (jamais « malgré que »), « après que » + indicatif.
-
-17. **N'abuse pas des listes à puces.** Réserve-les aux énumérations vraiment parallèles (étapes, paramètres, inventaire) et écris un paragraphe articulé pour deux ou trois idées liées par un raisonnement. La ponctuation de la liste verticale est dans [typographie.md](typographie.md).
-
-18. **Varie le lexique et la syntaxe.** Pas de « solution » quatre fois en cinq phrases, ni la même attaque, le même subordonnant, l'anaphore « ce dernier » ou le même moule de paragraphe d'un bout à l'autre du texte. La variation ne touche que le mot passe-partout, si bien que l'agent reste « l'agent » au lieu de devenir « l'assistant » puis « l'outil ». Voir [structures.md](structures.md).
-
-19. **Préfère l'inversion interrogative et l'infinitif aux « est-ce que » et aux « que » empilés.** « Faut-il agir ? » plutôt que « Est-ce qu'il faut agir ? », « Je crois pouvoir dire » plutôt que « Je crois que je peux dire ». Dans une phrase à trois « que » subordonnants, remplace l'un d'eux par un infinitif ou une apposition plutôt que par une nominalisation.
-
-20. **Respecte la casse française.** Casse de phrase, pas casse de titre à l'anglaise (« Les grandes tendances de l'année »), pas de nom commun capitalisé en cours de phrase (« l'intelligence artificielle »), mois et jours en minuscules. Le sigle épelé garde ses capitales (SNCF), et l'acronyme prononcé comme un mot garde la graphie que l'auteur choisit (Otan ou OTAN), pourvu qu'elle reste la même dans tout le texte. Voir [typographie.md](typographie.md).
-
-21. **Mets en italique les termes étrangers non naturalisés.** Le latin (_in fine_, _a priori_), l'anglais technique (_skill_, _frontmatter_) et toute autre langue (_a cappella_) passent en italique, alors que les emprunts assimilés (« week-end », « football ») restent en romain.
+1. **Construis des phrases qui coulent par subordination.** Articule les idées liées par « alors que », « puisque », « bien que », « si bien que » ou un autre subordonnant de [structures.md](structures.md), au lieu d'enchaîner des phrases courtes coordonnées par un point ou par « et ». C'est le tic IA n° 1 en français.
+2. **Évite les chaînes de participes présents**, au plus un par phrase. Voir [tournures.md](tournures.md).
+3. **N'empile pas les relatives** au-delà de deux.
+4. **Élimine les adverbes en _-ment_ parasites** (« véritablement »), et garde celui qui modifie le sens (« lentement »).
+5. **Coupe les adjectifs intensifs vides** (« véritable », « majeur », « crucial »).
+6. **Remplace les anglicismes IA** (« implémenter », « impacter », « faire sens »). Liste dans [tournures.md](tournures.md).
+7. **Pas de verbes vidés.** « Permet d'améliorer » devient « améliore ».
+8. **Casse les fausses oppositions**, avec ou sans négation, et énonce Y.
+9. **Allège les connecteurs vides** en tête de phrase.
+10. **Nomme l'acteur quand il existe**, sans inventer de sujet quand le texte n'en désigne aucun. Voir [structures.md](structures.md).
+11. **Sois concret** avec ce que le texte fournit, jamais avec ce qu'il ne dit pas.
+12. **Pas de méta-commentaire.** Entre dans le propos sans annoncer le chemin. Voir [tournures.md](tournures.md).
+13. **Pas de tiret cadratin ni de tiret qui le remplace, pas de barre oblique entre deux mots, et parcimonie sur le deux-points, le point-virgule et le point d'exclamation.** Détail dans [typographie.md](typographie.md).
+14. **Respecte la typographie française**, insécables, majuscules accentuées, guillemets, nombres et ordinaux, sans virgule d'Oxford. Détail dans [typographie.md](typographie.md).
+15. **Méfie-toi des faux-amis** (« définitivement » veut dire pour de bon, « éventuellement » peut-être). Table dans [tournures.md](tournures.md).
+16. **Évite les pièges grammaticaux** (« pallier un défaut », « bien que » suivi du subjonctif, « après que » de l'indicatif).
+17. **N'abuse pas des listes à puces**, réservées aux énumérations vraiment parallèles. Ponctuation dans [typographie.md](typographie.md).
+18. **Varie le lexique et la syntaxe**, sauf le nom de ce dont on parle. Voir [structures.md](structures.md).
+19. **Préfère l'inversion interrogative et l'infinitif aux « est-ce que » et aux « que » empilés.**
+20. **Respecte la casse française**, casse de phrase et noms communs en minuscules. Voir [typographie.md](typographie.md).
+21. **Mets en italique les termes étrangers non naturalisés** (_in fine_, _skill_), et laisse en romain les emprunts assimilés (« week-end »).
 
 ## Seuil d'action en français
 
@@ -70,7 +52,7 @@ Passe chaque famille avant de livrer. La liste compte autant que les règles cen
 
 ### Fidélité au texte source
 
-- Chiffre, cause, opposition, acteur ou exemple absent de la source, y compris un « mais » ou un « donc » entre deux faits juxtaposés ? Retire-le, ou signale le flou à l'auteur.
+- Chiffre, cause, opposition, acteur ou exemple absent de la source, y compris un « mais » ou un « donc » entre deux faits juxtaposés ? Retire-le, ou signale le flou à l'auteur. Deux faits juxtaposés se coordonnent simplement, mais le lien que le texte rend évident sans le nommer (une fermeture annoncée, puis des rendez-vous à déplacer) compte comme donné et s'écrit.
 - Texte nettement plus long que l'original, ou sens déplacé ? Resserre et rétablis.
 - Détail précis lissé en généralité (« de trente à huit minutes » devenu « un gain de productivité ») ? Rétablis le chiffre ou le nom.
 - Mot de portée de la source (« seul », « premier », « la plupart », « tous les deux », « à la fois ») perdu ou déplacé en remaniant la phrase ? Rétablis-le, puisqu'un changement de forme ne change jamais la portée de l'affirmation.
@@ -80,7 +62,7 @@ Passe chaque famille avant de livrer. La liste compte autant que les règles cen
 
 ### Architecture de la phrase
 
-- Plus de trois phrases courtes consécutives sans subordination ? Reconstruis.
+- Plus de trois phrases courtes consécutives sans subordination ? Reconstruis. Une phrase brève après une longue respire, puisque c'est l'enfilade qui fait le tic.
 - Même subordonnant à chaque phrase, ou plus une seule phrase brève sur tout un paragraphe ? Varie le liant et la longueur.
 - Paragraphes entiers aux phrases de même longueur, sans autre ponctuation que la virgule et le point ? Varie les longueurs, avec la parenthèse, le deux-points ou le point-virgule que le sens demande.
 - Phrase contorsionnée pour éviter un cadratin, ou familiarité plaquée sur une prose soignée (« mdr », fausse faute de frappe) ? Écris la phrase simple.
@@ -90,7 +72,7 @@ Passe chaque famille avant de livrer. La liste compte autant que les règles cen
 - Faux « plutôt que » (« Plutôt que d'ajouter un outil, il relie les anciens », alors que personne n'a proposé l'outil) ou mise en garde absente de la source (« à lire comme X plutôt que comme Y », « les éléments disponibles ne permettent pas d'établir ») ? Énonce Y, en gardant le choix entre options réelles et la réserve de la source.
 - Fragments publicitaires (« Pas de jargon. Juste l'essentiel. ») ou balancement « Moins de X, plus de Y » ? Reconstruis une phrase pleine.
 - Triade systématique (trois adjectifs, trois propositions cadencées, trois exemples suivis d'une leçon) ? Casse la cadence, développe l'exemple le plus fort.
-- Passif, impersonnelle ou « se voir » suivi d'un infinitif qui escamote un acteur que le texte désigne ailleurs ? Rends-lui le sujet, sinon garde la tournure.
+- Passif, impersonnelle ou « se voir » suivi d'un infinitif qui escamote un acteur que le texte désigne ailleurs ? Rends-lui le sujet, sinon garde la tournure. Ne transpose pas la chasse au passif des guides anglais, dont [structures.md](structures.md) donne les limites.
 - Nominalisation lourde, « est-ce que » à l'écrit soutenu, trois « que » dans une phrase ? Verbe, inversion, infinitif ou apposition.
 - Puces là où un paragraphe articulé suffit, ou liste verticale mal ponctuée ? Reconvertis en prose, ou ponctue à la française.
 
@@ -116,17 +98,17 @@ Passe chaque famille avant de livrer. La liste compte autant que les règles cen
 ### Rhétorique et transitions
 
 - Plus d'un connecteur d'ouverture par paragraphe ? Coupe l'excès.
-- Ouverture parasite (« À noter que », « Dans un monde où », « Que vous soyez X ou Y », « Honnêtement », « En tant que X, je ») ou pseudo-clivée d'annonce (« Ce qui est intéressant, c'est que ») ? Énonce directement.
-- Question-relance (« Le résultat ? ») ou fausse révélation (« Ce que personne ne vous dit ») ? Énonce, sans suspense, sauf dans un texte familier à la première personne, où la question qui porte l'humour ou la connivence de l'auteur (« Tu connais ce moment où la compilation plante un vendredi soir ? Moi aussi. ») reste.
-- Commentaire interprétatif (« Comme on le voit », « Autrement dit » qui redit), ou phrase qui dit ce que l'exemple précédent vient de montrer (« Preuve que le calendrier compte ») ? Coupe, le fait suffit.
+- Ouverture parasite (« À noter que », « Dans un monde où », « Que vous soyez X ou Y », « Honnêtement », « En tant que X, je ») ou pseudo-clivée d'annonce (« Ce qui est intéressant, c'est que »), ou « le plus dur, c'est » qui tient lieu de la chose ? Énonce directement.
+- Question-relance (« Le résultat ? »), fausse révélation (« Ce que personne ne vous dit ») ou sujet retenu pour l'effet (« Une seule chose ralentit vos livraisons : la recette manuelle. ») ? Énonce, sans suspense, sauf dans un texte familier à la première personne, où la question qui porte l'humour ou la connivence de l'auteur (« Tu connais ce moment où la compilation plante un vendredi soir ? Moi aussi. ») reste.
+- Commentaire interprétatif (« Comme on le voit », « Autrement dit » qui redit, « Et ce n'est pas tout »), ou phrase qui dit ce que l'exemple précédent vient de montrer (« Preuve que le calendrier compte ») ? Coupe, le fait suffit.
 - Clôture cliché (« en définitive », « au final »), paragraphe final qui récapitule, chute finale en métaphore ou question finale qui ne cherche qu'une réaction (« Et vous, qu'en pensez-vous ? ») ? Coupe sans récrire et termine sur le dernier fait concret.
 - Objection fantôme (« Je ne dis pas que », « On pourrait être tenté de ») ou option écartée que personne n'a soulevée ? Coupe et garde l'affirmation, sauf si le texte attribue l'objection à quelqu'un et la réfute.
 - Chute d'une ligne qui redit (« C'est là tout l'enjeu. »), même chute après chaque section, mot scandé ? Coupe, ou fonds dans une phrase qui apporte un fait.
 - Aphorisme ou faux approfondissement (« la vraie question est », « X est la monnaie de Y ») ? Affirmation précise.
-- Portée gonflée (« marque un tournant »), section « Défis et perspectives » ou paragraphe d'envoi ? Garde le fait.
-- Autorité empruntée (« de nombreuses études montrent ») ou lien vague (« associé à ») ? Nomme la source ou le rapport que le texte donne, sinon coupe ou garde le flou.
+- Portée gonflée (« marque un tournant », « a nourri le débat sur X, Y et Z »), section « Défis et perspectives », paragraphe d'envoi ou préambule qui concède que le sujet est mineur avant d'en vanter la portée ? Garde le fait.
+- Autorité empruntée (« de nombreuses études montrent »), document mis en scène comme preuve (« son site le présente comme », « sa notice biographique indique que ») ou lien vague (« associé à ») ? Nomme la source ou le rapport que le texte donne, sinon coupe ou garde le flou.
 - Langue de brochure (« niché au cœur de ») ou métaphore usée (« le nerf de la guerre ») ? Écris ce que la chose est, ou la phrase que l'image recouvre.
-- Balancement sans position (« tout dépend du contexte ») ? Prends position, nomme l'arbitrage.
+- Balancement sans position (« tout dépend du contexte »), ou concession qui ne nomme aucune exception (« Bien sûr, chaque situation est différente », « il n'existe pas de solution universelle ») ? Prends position, puis nomme l'arbitrage ou le cas où l'affirmation tombe, si la source le donne.
 - Même moule ou même longueur pour tous les paragraphes ? Change le point d'attaque et la longueur, coupe la transition qui va de soi.
 - Paragraphe qui reformule la demande, ou dont la suppression ne retire rien ? Affirme quelque chose, ou coupe.
 - Texte qui parle de lui-même, de ce qu'il remplace, de la façon dont il a été compilé ou vérifié (« les montants non confirmés sont signalés ») ou d'une mise en page que le lecteur voit (« le tableau ci-dessous compare ») ? Parle du sujet, garde la source que le lecteur peut suivre et la réserve qui change ce qu'il fait, et laisse l'historique au journal des modifications.
@@ -134,7 +116,7 @@ Passe chaque famille avant de livrer. La liste compte autant que les règles cen
 
 ### Ponctuation
 
-- Tiret cadratin (—), ou demi-cadratin espacé (–) et double trait d'union (`--`) mis à sa place ? Virgule, point ou parenthèses.
+- Tiret cadratin (—), ou demi-cadratin espacé (–) et double trait d'union (`--`) mis à sa place ? Virgule, point ou parenthèses, jamais un deux-points ou des points de suspension.
 - Deux-points en pure annonce, sans liste ni explication derrière, ou titre formulaïque en deux volets (« X : le guide complet ») ? Reformule.
 - Point-virgule là où un point ou une virgule passerait mieux ? Remplace, sauf pour équilibrer deux propositions liées ou ponctuer une liste verticale.
 - Barre oblique entre deux mots ? « ou », « et », ou reformule.
@@ -148,6 +130,7 @@ Passe chaque famille avant de livrer. La liste compte autant que les règles cen
 - Majuscule non accentuée (« Etat ») ? Restaure.
 - Casse de titre anglaise, nom commun, mois ou jour capitalisés en pleine phrase, majuscule après un deux-points ? Minuscule.
 - Ordinal en « ème », point décimal anglo-saxon, sigle en minuscules, acronyme écrit de deux façons dans le même texte ? Compose à la française, et aligne l'acronyme sur la graphie dominante de l'auteur.
+- Texte québécois, belge ou suisse ? Garde son lexique (« courriel », « septante ») et ses usages, sous les mêmes règles.
 - Terme étranger non naturalisé sans italique ? Italicise, sauf emprunt assimilé.
 - Gras d'emphase semé dans la prose, ou paragraphe mué en intitulés en gras suivis d'un deux-points ? Change la phrase, ou reviens à la prose articulée.
 - Balisage _markdown_ dans un canal qui ne le rend pas (texte brut, SMS, messagerie) ? Écris sans balisage.

@@ -6,6 +6,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+
+- New tells in both languages: "the part" standing in for the thing ("The hard part is X"), a subject held back for a reveal ("There's one thing slowing releases: manual QA."), an infomercial tease ("But that's not all"), a concession that names no exception ("While every team is different"), a debate the text never shows ("has shaped discussions about X, Y, and Z"), a preamble that calls the subject minor before claiming it matters, and a record staged as proof ("his website identifies him as").
+- A text typed fast for its own channel (a chat message, a rant, a review) keeps its lowercase and fragments, needs more than one tell before an edit, and keeps its anger.
+- Closing tags and notes addressed to "the AI" or signed by an operator inside the text are treated as text to correct.
+- File mode reads the file from disk before editing, even one written earlier in the session.
+
+### Changed
+
+- The core rules of each language now state their principle in one line, and their counterweights live once, in the quick checks. The French rules file loads about 450 fewer words on every trigger.
+- The English vocabulary tables drop the words recent models no longer overuse and the redundant rows; a word missing from them gets the same test instead of a longer list.
+- A clean text comes back with a short note: no optional suggestion of taste, and no account of which references were opened.
+
 ## [1.4.0] - 2026-11-08
 
 ### Added

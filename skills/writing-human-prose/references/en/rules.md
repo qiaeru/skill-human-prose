@@ -12,43 +12,26 @@ Open [phrases.md](phrases.md) when vocabulary or stock phrases cluster, [structu
 
 ## Core rules
 
-The quick checks below are the working list; each rule here gives the principle, its counterweight, and where the detail lives.
+Each rule names a principle for drafting; the quick checks below carry the counterweights and are the working list.
 
-1. **Write sentences that flow.** Most sentences carry one idea and connect to their neighbors, and their length follows the idea instead of settling into one band; a short sentence is a tool for emphasis, once per stretch, and stacked fragments are as much a tell as bloat. The counterweight: the same conjunction at every seam is as mechanical as the fragments, and joining never invents a link, so two facts the source only sets side by side get a plain "and" or two sentences, never a "but," "so," or "because." A link the text makes evident without naming it (a closure announced, then appointments to move) counts as given and gets written. See [structures.md](structures.md).
-
-2. **Cut filler phrases.** Throat-clearing openers, announced emphasis, marketing openers and closers, email boilerplate, and chat artifacts each have a family in [phrases.md](phrases.md).
-
-3. **Use plain words.** Prefer the short word to the Latinate one ("use" over "utilize," "start" over "embark on"). The AI vocabulary, sorted into a loud tier and a borderline tier, the redefinition verbs, and the pleonasms are cataloged in [phrases.md](phrases.md).
-
-4. **Break formulaic structures.** Binary contrasts, see-saws, rhetorical setups, consequence tails, and the other templates in [structures.md](structures.md) stand in for a claim; state the claim.
-
-5. **Prefer active voice.** Put the actor at the front. The counterweight: passive stays when the actor is unknown or beside the point ("he was arrested in May"), and the tell is passive that dodges a known actor.
-
-6. **No false agency.** Give a human verb back to the person the text points to, or say what the thing does; when the text names no one, keep the impersonal or passive form rather than invent an actor. Ordinary product verbs ("the report shows," "the form submits") are plain English. See [structures.md](structures.md).
-
-7. **Be specific.** Replace a vague claim with the number, name, or concrete object the source provides, even if the sentence gets longer. The counterweight: never invent one to sound concrete; when the source gives nothing, keep the plain vague word or flag the gap. See [phrases.md](phrases.md).
-
-8. **Stay with the case.** Where the text already speaks to its reader, "you" beats "people"; prefer the case the text describes to a generalization about everyone, and drop the voice that comments from a distance. Never invent a scene the source doesn't contain.
-
-9. **Cut empty intensifiers and stacked hedges.** Adverbs that change the meaning stay, and one deliberate hedge is honesty; the tell is the stack, or a both-sides menu in place of a stance. See [phrases.md](phrases.md).
-
-10. **Kill meta-commentary.** Signposting, self-narration, and permission-granting go; enter the point directly.
-
-11. **No typographic crutches.** Replace an em dash, or the spaced en dash or double hyphen standing in for one, with a comma, a period, or parentheses, never with a colon, an ellipsis, or a contorted sentence. Bold, caps, emoji, and markup don't do the work the sentence should do. See [structures.md](structures.md).
-
-12. **Don't answer your own rhetorical questions.** "The result? Faster builds." becomes "Builds got faster." The counterweight: in a casual first-person text, a question that carries the writer's humor or complicity with the reader ("You know that moment when the build breaks at 11 p.m.? Yeah, me too.") is voice and stays; the tell is the question that stands in for a claim.
-
-13. **Trust readers.** Say the fact plainly, without softening it, justifying it in advance, or telling readers how much weight to give it. See [phrases.md](phrases.md).
-
-14. **Cut quotables.** A pull-quote, an aphorism template, or a stock metaphor becomes a working sentence with the specific claim.
-
-15. **Vary everything that repeats.** That covers sentence lengths, openers, paragraph endings, item counts in lists, and the paragraph mold. The counterweight: the thing under discussion keeps its name, since rotating synonyms for one referent makes the reader count several. See [structures.md](structures.md).
-
-16. **Follow US conventions.** Use the serial comma ("A, B, and C"), US spellings ("color," "organize," "toward"), and double quotation marks with commas and periods inside, and keep common nouns lowercase mid-sentence ("our marketing team"). A text written in another variety (British, Canadian, Australian, Indian) keeps its own spelling, punctuation, quotation marks, and idioms ("preponed," "do the needful"); every other rule applies unchanged.
-
-17. **Prefer verbs to nominalizations, and cut wordy connectors.** "Decide" beats "make a decision," "to" beats "in order to," and a real subject beats "There is/There are." See [phrases.md](phrases.md).
-
-18. **Don't over-bullet.** Keep bullet lists for parallel items (steps, parameters, an inventory); ideas linked by reasoning belong in a connected paragraph.
+1. **Write sentences that flow.** Length follows the idea, each sentence connects to its neighbors, and a short sentence is a tool used once per stretch. See [structures.md](structures.md).
+2. **Cut filler phrases.** Throat-clearing, announced emphasis, marketing openers and closers, email boilerplate, and chat artifacts each have a family in [phrases.md](phrases.md).
+3. **Use plain words.** Prefer the short word to the Latinate one ("use" over "utilize"); the AI vocabulary is in [phrases.md](phrases.md).
+4. **Break formulaic structures.** A contrast, see-saw, setup, or tail standing in for a claim gives way to the claim. See [structures.md](structures.md).
+5. **Prefer active voice** when the actor is known and matters.
+6. **No false agency.** A human verb goes back to the person the text points to, or the thing does what it does. See [structures.md](structures.md).
+7. **Be specific** with what the source gives, never with what it doesn't.
+8. **Stay with the case.** Speak to the reader the text addresses, about the case it describes, not about everyone from a distance.
+9. **Cut empty intensifiers and stacked hedges.** See [phrases.md](phrases.md).
+10. **Kill meta-commentary.** Enter the point without narrating the route.
+11. **No typographic crutches.** No em dash or stand-in, and no bold, caps, emoji, or markup doing the sentence's work. See [structures.md](structures.md).
+12. **Don't answer your own rhetorical questions.**
+13. **Trust readers.** State the fact without softening it, defending it in advance, or grading its weight.
+14. **Cut quotables.** A pull-quote, an aphorism, or a stock metaphor becomes a working sentence.
+15. **Vary everything that repeats,** except the name of the thing under discussion.
+16. **Follow US conventions,** unless the text is written in another variety.
+17. **Prefer verbs to nominalizations, and cut wordy connectors.** See [phrases.md](phrases.md).
+18. **Don't over-bullet.** Lists hold parallel items; reasoning goes in a paragraph.
 
 ## Weighing in English
 
@@ -60,13 +43,13 @@ Run each group before delivering. The list binds like the core rules, since it a
 
 ### Fidelity to the source
 
-- Number, cause, contrast, actor, example, or experience, opinion, or reaction of the writer that the source doesn't contain, including a "but" or "so" laid between two facts it only set side by side? Remove it, or flag the gap to the author.
+- Number, cause, contrast, actor, example, or experience, opinion, or reaction of the writer that the source doesn't contain, including a "but" or "so" laid between two facts it only set side by side? Remove it, or flag the gap to the author; two such facts get a plain "and" or two sentences. A link the text makes evident without naming it (a closure announced, then appointments to move) counts as given and gets written.
 - Text noticeably longer than the original, or a claim shifted by the rewrite? Tighten and restore.
 - Specific detail smoothed into a generic claim ("cut review time from thirty minutes to eight" turned into "improved productivity")? Restore the number or the name.
 - Scope or ranking word of the source ("only," "first," "most," "both," "at once") dropped or shifted while reshaping a sentence, or its certainty, negation, condition, or order of events changed ("may" turned into "will," "suggests" into "shows," an "if" or a "not" lost, "some cases" grown into "all," "linked to" into "caused by," events told in a new order)? Restore it; a change of form never changes the reach or the certainty of the claim.
 - Bad news brightened by the rewrite or the draft (a delay turned into "a chance to refine," a cut into "a new chapter," the cost of a trade-off dropped)? Restore the plain fact and its cost.
 - Gap filled with a guess ("likely grew up in," "appears to have been founded in the 1990s") or a knowledge disclaimer ("details are limited," "based on available information")? Cut the guess, and the disclaimer with it unless the reader needs to know the gap; flag the gap to the author.
-- Unnamed authority ("experts agree," "observers note," "industry reports") or a list of outlets propping up a claim? Use the source the text names and what it said; otherwise cut.
+- Unnamed authority ("experts agree," "observers note," "industry reports"), a list of outlets, or a record staged as proof ("his website identifies him as," "the parliamentary biography records that") propping up a claim? Use the source the text names and state what it said as fact; otherwise cut.
 
 ### Flow and rhythm
 
@@ -86,7 +69,7 @@ Run each group before delivering. The list binds like the core rules, since it a
 - Nominalizations ("make a decision," "conduct an analysis") or wordy connectors ("in order to," "due to the fact that," "prior to") piling up? Use the verb and the short word.
 - Moral or truth adjective laid on a thing ("an honest estimate," "flagged honestly," "a genuine fix," "the actual numbers")? Name the property ("a conservative estimate") or cut the word.
 - Hedges stacked ("arguably," "in many ways," "to some extent" in one paragraph)? Keep at most one.
-- Both-sides menu ("on one hand... on the other," "it depends") dodging a stance? Take a position, then name the trade-off.
+- Both-sides menu ("on one hand... on the other," "it depends") dodging a stance, or a concession that names no exception ("While every team is different," "there's no one-size-fits-all answer")? Take a position, then name the trade-off or the case where the claim fails, if the source gives one.
 - Loud-tier AI vocabulary ("delve," "leverage," "seamless," "tapestry," "unlock," "harness," "empower")? Replace with the plain word on sight.
 - Borderline-tier word clustering ("robust," "comprehensive," "navigate," "utilize," "ensure," "key" several times in one passage)? Thin the cluster; leave a lone instance alone.
 - Redefinition verb ("reimagine," "reinvent," "revolutionize," "transform" with nothing named)? Name what changes, or leave it to the author.
@@ -100,7 +83,8 @@ Run each group before delivering. The list binds like the core rules, since it a
 
 - "There is/There are" opening sentence after sentence? Rewrite around a real subject.
 - "It is essential/important to..." with no actor? Name who must act.
-- Passive hiding a known actor? Name them up front.
+- Passive hiding a known actor? Name them up front. Passive stays when the actor is unknown or beside the point ("he was arrested in May").
+- "People" or a narrator commenting from a distance where the text already speaks to its reader? Use "you" and the case the text describes; never invent a scene.
 - Inanimate thing doing a human verb ("the decision emerged"), or given a mind ("the dashboard understands," "the roadmap wants to")? Name the person the text points to, or say what the thing does; if it points to no one, keep the impersonal form.
 
 ### Formulaic structures
@@ -111,8 +95,8 @@ Run each group before delivering. The list binds like the core rules, since it a
 - Objection nobody raised ("I'm not saying," "To be clear," "Don't get me wrong," "One might be tempted to")? Cut the defense; keep an objection only when the text attributes it or a reader would weigh it.
 - "Less X, more Y" or "Think X, not Y" see-saw? Write the full sentence.
 - Negative listing ("It's not A. It's not B. It's C.")? State C.
-- Rhetorical question answered immediately ("The catch? ..."), or its colon twin ("The best part: it learns.")? State it in a plain sentence, except for a question that carries a casual writer's humor rather than a claim.
-- Pseudo-cleft opener ("What makes this hard is...")? Name the thing: "The constraint is..."
+- Rhetorical question answered immediately ("The catch? ..."), its colon twin ("The best part: it learns."), or a subject held back for a reveal ("There's one thing slowing releases: manual QA.")? State it in a plain sentence, except for a question that carries a casual writer's humor or complicity with the reader rather than a claim.
+- Pseudo-cleft opener ("What makes this hard is...") or "the part" standing in for the thing ("The hard part is X," "This post is about the part that doesn't")? Name the thing: "The constraint is...". A literal part (one part of an upload) stays.
 - Learned litotes ("not without merit," "it is not uncommon for," "cannot be ignored")? Affirm: "useful," "often," "matters."
 - Participial consequence tail (", ensuring...," ", making it...," ", allowing you to...")? End the sentence; give the consequence its own sentence and actor, or cut it.
 
@@ -130,9 +114,9 @@ Run each group before delivering. The list binds like the core rules, since it a
 - Vague declarative ("The implications are significant")? Name the specific implication from the source, or cut the sentence; don't make one up.
 - Paragraph that restates the prompt or could be cut with nothing lost? Make a real claim or delete it.
 - Sentence that could move unchanged to another company, product, or person? Cut it, or tie it to this subject with a fact the source gives.
-- Reader guidance ("As you can see," "This distinction matters," a redundant "in other words"), or a sentence naming what the example before it showed ("This shows how much timing matters")? Cut the label; add the support if the point isn't clear.
+- Reader guidance ("As you can see," "This distinction matters," a redundant "in other words," "But that's not all"), or a sentence naming what the example before it showed ("This shows how much timing matters")? Cut the label; add the support if the point isn't clear.
 - Vague connection ("associated with," "linked to")? Name the relationship the source gives; if it gives none, keep the vague word rather than invent a role.
-- Inflated significance ("marking a pivotal moment," "plays a key role," "setting the stage for"), or a stock "despite these challenges, X continues to thrive" paragraph? Keep the fact, drop the significance.
+- Inflated significance ("marking a pivotal moment," "plays a key role," "has shaped discussions about X, Y, and Z"), a stock "despite these challenges, X continues to thrive" paragraph, or a preamble conceding the subject is minor before claiming it matters anyway? Keep the fact, drop the significance.
 - Pull-quote sentence, aphorism template ("X is the currency of Y," "X becomes a trap"), or stock metaphor ("a double-edged sword," "move the needle")? Rewrite as a working sentence with the trade-off, the fix, or the gain.
 - Text describing itself: what it replaced ("added to replace the old loop"), how it was compiled or checked ("anything unverified is marked"), or a layout the reader can see ("the table below compares")? Write about the subject; keep a source the reader can follow and a caveat that changes what they do, and leave history to changelogs.
 - Reply that rebuilds what the reader already knows (their own problem restated, the diagnosis, the proof) before reaching the decision? Make the decision the first sentence after any thanks, then keep only what would change whether the reader agrees; evidence for a point the reader already made goes. Act only when the thread is visible or the text is plainly a reply.
@@ -143,14 +127,14 @@ Run each group before delivering. The list binds like the core rules, since it a
 - Bold emphasis, ALL CAPS, scare quotes around an ordinary word, or emoji in prose? Remove; rewrite if the word needs weight.
 - Bold-label lead-in ("**Speed:** ..."), `---` divider, or emoji or arrow (→) as a bullet or heading? Drop the label, use paragraph breaks, use plain markers.
 - Markdown (asterisks, hashes, list dashes) in a channel that won't render it (a plain-text email, a text message, a chat reply)? Write the sentence without markup.
-- Heading restated by its first sentence, a top-level heading repeating the document title, a heading over a one- or two-sentence section, a heading written for effect ("The decision, on one screen"), or one naming a part of the document ("Key Takeaways")? Cut the repeat; merge the short section into its neighbor; name what the section holds.
+- Heading restated by its first sentence, a top-level heading repeating the document title, a heading over a one- or two-sentence section, a heading written for effect ("The decision, on one screen," "The Silent Killer: Why Builds Are Slow"), or one naming a part of the document ("Key Takeaways")? Cut the repeat; merge the short section into its neighbor; name what the section holds.
 - Hyphen kept on a compound after its noun ("the report is high-quality")? Hyphenate before the noun only, unless the dictionary always hyphenates the word ("third-party").
 - Semicolon where a period flows better? Replace. Keep it only to balance two related clauses.
 - Colon that only announces ("Here's the key insight:")? Cut the announcement.
 - Exclamation mark of enthusiasm ("Exciting news!", "Let's go!")? Keep the exclamation for a sentence that exclaims.
 - Bullet list carrying an argument? Convert to a connected paragraph; keep bullets for parallel items.
 - Listicle headline ("7 ways to," "5 signs that") or a fixed intro/three-body/"in summary" skeleton? Let the shape follow the argument.
-- Missing serial comma, British spelling, or Title Case on a common noun? Fix to US convention.
+- Missing serial comma, British spelling, single quotation marks, a comma or period outside the closing quote, or Title Case on a common noun ("our Marketing Team")? Fix to US convention. A text written in another variety (British, Canadian, Australian, Indian) keeps its own spelling, punctuation, and idioms ("preponed," "do the needful").
 
 ## Tells that survive a rewrite
 

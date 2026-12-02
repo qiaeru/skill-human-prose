@@ -212,8 +212,10 @@ The cleft delays the point behind a "what" clause.
 | "What's interesting is that..." | State the interesting thing |
 | "What this means is..." | "This means..." or just say it |
 | A paragraph opened on "So" by reflex | Open on the content |
+| "The hard part is..." / "the part that doesn't" / "the part worth sharing" | Name the thing; "the part" points at something the text never names |
+| "There's one thing slowing your releases: manual QA." | "Manual QA slows your releases." The colon stages a reveal for a single noun |
 
-A genuine question or a Wh- sentence is fine in moderation; the tell is the cleft used as a reflex to launch sentences.
+A genuine question or a Wh- sentence is fine in moderation, and so is a literal part (one part of a multipart upload); the tell is the cleft or the stand-in used as a reflex to launch sentences. A setup that announces a real list ("There are three plans: Starter, Team, and Enterprise") is ordinary.
 
 ## Participial Consequence Tails
 

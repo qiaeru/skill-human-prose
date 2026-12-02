@@ -148,6 +148,8 @@ Ces amorces annoncent l'idée au lieu de la livrer.
 - « Dans cet article, nous allons voir... »
 - la question posée pour y répondre aussitôt soi-même
 - la seconde accroche avant que la première ait livré quoi que ce soit (« La plupart des outils s'arrêtent là. Pas celui-ci. »)
+- « le plus dur, c'est », « la partie qui coince », qui désignent une chose que le texte ne nomme jamais, à remplacer par la chose elle-même
+- le sujet retenu pour l'effet (« Une seule chose ralentit vos livraisons : la recette manuelle. »), qui devient « La recette manuelle ralentit vos livraisons. », alors que l'annonce d'une vraie liste (« Trois offres existent : Découverte, Équipe et Entreprise. ») reste
 - la comparaison que le texte ne soutient pas (« les deux choses que les autres oublient »), à garder avec un concurrent nommé et un fait
 
 Entre dans le propos. Les fausses révélations et les commentaires interprétatifs sont listés dans [tournures.md](tournures.md).

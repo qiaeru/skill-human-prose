@@ -72,6 +72,7 @@ Crutches that ask for a pause:
 - "Make no mistake"
 - "Full stop." / "Period."
 - "And honestly? That's the point."
+- "But that's not all." / "And it gets better." (an infomercial tease before the next point; join the point to the one before)
 
 Significance asserted rather than shown:
 
@@ -173,18 +174,13 @@ The loud tier holds words a person seldom writes outside marketing copy or model
 | Realm | Field, area |
 | Myriad / a plethora of | Many, dozens of |
 | Embark on | Start |
-| Elevate | Improve, raise |
 | Unlock (potential) / unleash | Name the concrete gain |
 | Harness (the power of) | Use |
 | Empower | Let; name what they can now do |
 | Transformative | Name the change |
-| Ever-evolving | Changing |
 | A testament to | Shows |
 | A rich tapestry | Cut; name the parts |
 | Game-changer | Name what changed |
-| Paradigm shift | Name what changed |
-| Supercharge | Speed up, improve; or name the gain |
-| A beacon of (hope, innovation) | Cut; say what it did |
 | Landscape (context) | Situation, field |
 | Nestled (in the heart of) | In, near |
 
@@ -197,30 +193,19 @@ The borderline tier holds ordinary English words that become a tell by density. 
 | Comprehensive | Full, complete |
 | Crucial / pivotal / vital | Important (or show why it matters) |
 | Foster | Build, encourage |
-| Bolster | Strengthen |
 | Underscore / highlight | Show, stress |
 | Showcase | Show |
-| Holistic | Whole (or cut) |
-| Cutting-edge / state-of-the-art | New, latest |
-| Fast-paced | Busy (or cut) |
 | Streamline | Simplify |
-| Facilitate | Help, make easier |
-| Multifaceted | Complex; or name the facets |
 | Navigate (challenges) | Handle, address |
-| Deep dive | Close look, analysis |
 | Ensure / ensuring | Check, guarantee; or name what prevents the failure |
 | Key (as in "key insights") | Main, central; or show why it matters |
 | Intricate / intricacies | Complex, detailed; or name the parts |
-| Interplay | Say how the two things affect each other |
 | Meticulous(ly) | Careful(ly), or cut |
-| Garner | Get, win, earn |
-| Enduring / lasting (as praise) | Cut, or say how long it has held |
 | Quietly (as a significance cue: "quietly shipped") | Cut |
 | Aims to | Say what it does, not what it intends |
 | Vibrant | Name what is happening there |
-| Resonate (with) | Appeal to, matter to; or say who agreed and why |
 
-Watch lists age with each model. Recent output leans on "clearer," "dependable," "echoed," "practical," "prioritize," "steady," and "universally." Each is an ordinary word, so thin them only when several gather in one passage.
+These tables age with each model release, and recent models write most of these words at about the human rate, so a word missing from them gets the same test: would a plain writer choose it here, or does it only make the claim sound bigger? Several inflated words in one passage say more than any single one.
 
 ## Business Jargon
 
@@ -230,14 +215,10 @@ Office idiom that stands in for a plain verb.
 | --- | --- |
 | Circle back | Come back to |
 | Moving forward | From now on |
-| On the same page | In agreement |
-| Take a step back | Rethink |
 | Lean into | Commit to, work with |
-| Double down | Commit further, invest more |
 | Unpack (analysis) | Explain, break down |
 | Best-in-class / world-class | Name the measurable edge |
 | Synergy | Name what combines and why it helps |
-| Touch base | Talk, check in |
 | Low-hanging fruit | The easy wins (or name them) |
 
 ## Copula Dodges
@@ -259,17 +240,11 @@ Multi-word detours around a short word. They count in a cluster: replace them wh
 | --- | --- |
 | In order to | To |
 | Due to the fact that | Because |
-| Despite the fact that | Although |
 | In the event that | If |
 | Prior to | Before |
-| Subsequent to | After |
 | Is able to / has the ability to | Can |
-| A number of | Several, many |
 | A variety of / a wide range of | Several, many; or name them |
-| The majority of | Most |
 | At this point in time | Now |
-| On a daily basis | Daily |
-| For the purpose of | To, for |
 | In the process of [doing] | [Doing] |
 | With regard to / in terms of | About, for, on |
 
@@ -282,12 +257,8 @@ A verb frozen into a noun, then propped up by a weak verb. Use the verb.
 | Make a decision | Decide |
 | Conduct an analysis / an evaluation | Analyze, evaluate |
 | Provide assistance | Help |
-| Reach a conclusion | Conclude |
-| Give consideration to | Consider |
-| Carry out an investigation | Investigate |
 | Perform a review | Review |
 | The implementation of X | Implementing X |
-| The creation of X | Creating X |
 
 ## Expletive and Impersonal Openers
 
@@ -314,7 +285,7 @@ Truth and moral adjectives laid on things are the same reflex in adjective form:
 
 Hedges follow the same logic. One deliberate hedge ("probably," "in most cases") is honest writing. The tell is the reflexive stack: "arguably," "in many ways," "to some extent," "it could be argued," "more often than not" piling up in one paragraph. Keep at most one, and only where the uncertainty is real.
 
-Hedging into a both-sides menu is the same dodge wearing a structure: "on one hand... on the other," "it depends," a balanced list of every option instead of a stance. Take a position, then name the real trade-off if one exists.
+Hedging into a both-sides menu is the same dodge wearing a structure: "on one hand... on the other," "it depends," a balanced list of every option instead of a stance. Take a position, then name the real trade-off if one exists. The reflexive concession is its one-clause form: "While every team is different," "Of course, every situation is unique," "there's no one-size-fits-all answer" grant an exception without naming it. Name the case where the claim fails if the source gives one; otherwise cut the concession.
 
 ## Connector Stacking
 
@@ -351,16 +322,10 @@ Two words where one already says it. Cut the redundant half.
 | --- | --- |
 | Advance planning / plan ahead in advance | Planning, plan ahead |
 | End result / final outcome | Result, outcome |
-| Past history / past experience | History, experience |
-| Future plans | Plans |
 | Collaborate together / join together | Collaborate, join |
 | Each and every | Each, every |
-| Completely eliminate | Eliminate |
 | Absolutely essential | Essential |
-| Close proximity | Near |
 | Free gift / added bonus | Gift, bonus |
-| Repeat again | Repeat |
-| Unexpected surprise | Surprise |
 
 ## Email Boilerplate
 
@@ -421,6 +386,8 @@ An ordinary fact dressed as a turning point, a legacy, or a promise. The fact un
 - "underscores its importance"
 - "a step in the right direction"
 - "exciting times ahead" / "the future looks bright"
+- "has shaped discussions about" / "sparked debate about" / "contributed to wider conversations on" (a debate the text never shows, often closing on three abstract nouns)
+- "Though it saw only limited use, it contributes to the broader history of" (a preamble that concedes the subject is minor, then claims its importance anyway)
 
 The move scales up to the paragraph. A stock "challenges and outlook" section ("Despite these challenges, X continues to thrive") and a send-off paragraph promising the future say nothing the reader can use; cut them and end on the last concrete fact, or on the plans the source actually states.
 
@@ -445,6 +412,7 @@ An unnamed authority stands in for what was said, or a list of prestige outlets 
 - "several publications" / "cited in [a list of outlets]" / "featured in"
 - "trade publications" / "independent coverage"
 - "an active social media presence" / "over N followers"
+- "his website identifies him as" / "the official register records that" / "is listed in" (a record staged as proof of an ordinary fact; state the fact and cite the record once, if at all)
 - "trusted by thousands of teams" / "loved by customers worldwide"
 
 When the text names the real source and what it said, use that. Otherwise cut the unsupported claim or the list. Never invent a source; a missing citation on its own is not a tell, since most writing is unsourced.
