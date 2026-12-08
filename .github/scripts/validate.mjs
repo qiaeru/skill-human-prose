@@ -109,7 +109,7 @@ const FRENCH_CHECKS = [
 // 13, 14, 20, and 21.
 const MENTION_CHECKS = [
   [
-    /\b(?:delve|delving|leverage[sd]?|leveraging|seamless(?:ly)?|tapestry|testament|game-changer|myriad|plethora)\b/i,
+    /\b(?:delve|delving|leverage[sd]?|leveraging|seamless(?:ly)?|tapestry|testament|game-changer|myriad|plethora|realm|embark(?:s|ed|ing)?|unleash(?:es|ed|ing)?|empower(?:s|ed|ing)?|transformative|nestled)\b/i,
     'loud AI vocabulary in prose; use the plain word, or quote it as a mention',
   ],
 ];
