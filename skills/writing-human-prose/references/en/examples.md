@@ -50,7 +50,7 @@ Each "After" is fluent, natural US English: full sentences that connect, concret
 **After:**
 > "The fastest code reviews are the ones with a clear description, not the shortest ones."
 
-**Changes:** Stated the claim directly and dropped the staged question, the preview, and the prompt. The source gives no reason for the claim, so the rewrite adds none.
+**Changes:** Stated the claim directly and dropped the staged question, the preview, and the prompt. The source itself rules out the shortest reviews, so that clause stays, as in example 1; it gives no reason for the claim, so the rewrite adds none.
 
 ## Example 6: AI Vocabulary
 
@@ -148,9 +148,9 @@ Each "After" is fluent, natural US English: full sentences that connect, concret
 > "Our documentation is clear, concise, and compelling. The onboarding is fast, friendly, and frictionless. The product is simple, scalable, and secure."
 
 **After:**
-> "The documentation is short and clear, onboarding takes little time, and the product stays simple and secure as it scales."
+> "The documentation is short and clear, and onboarding takes little time. The product is simple and secure, and it scales."
 
-**Changes:** Broke three consecutive alliterative triads into one sentence with uneven items, dropping the adjectives that said nothing ("compelling," "friendly") and keeping the claims that do ("clear," "fast," "secure").
+**Changes:** Broke three consecutive alliterative triads into two sentences with uneven items, dropping the adjectives that said nothing ("compelling," "friendly") and keeping the claims that do ("clear," "fast," "secure").
 
 ## Example 16: Over-Compression
 
@@ -168,7 +168,7 @@ Each "After" is fluent, natural US English: full sentences that connect, concret
 > "In conclusion, remote work is here to stay. Only time will tell how organizations will adapt, but one thing is certain: the future of work has arrived."
 
 **After:**
-> "Remote work will last, and organizations are still working out how to adapt to it."
+> "Remote work will last, and it isn't yet clear how organizations will adapt to it."
 
 **Changes:** Replaced three closing clichés with the two claims underneath them.
 
@@ -203,7 +203,7 @@ Each "After" is fluent, natural US English: full sentences that connect, concret
 > "It is important to note that there are several settings that must be configured before the first run. It is recommended that a backup be performed."
 
 **After:**
-> "Configure the required settings before the first run, and back up your data first."
+> "Configure the required settings before the first run, and back up your data."
 
 **Changes:** Two impersonal openers and an expletive "there are" became direct instructions. The source doesn't list the settings, so the rewrite leaves the list to the author rather than guess at it.
 
@@ -263,7 +263,7 @@ Each "After" is fluent, natural US English: full sentences that connect, concret
 > "Experts agree that the 2019 redesign marked a pivotal moment in the company's history, setting the stage for its later growth. The product has since been featured in TechCrunch, Wired, The Verge, and several trade publications."
 
 **After:**
-> "The company redesigned the product in 2019 and has grown since. TechCrunch, Wired, and The Verge have covered it."
+> "Since redesigning its product in 2019, the company has grown, and TechCrunch, Wired, and The Verge have covered the product."
 
 **Changes:** The unnamed experts and the two significance phrases went; the redesign, its date, and the later growth are the source's own. The three named outlets stay as facts, and the unnamed "trade publications" go, since the source can't say which.
 

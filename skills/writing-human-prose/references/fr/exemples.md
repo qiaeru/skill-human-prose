@@ -14,13 +14,13 @@ La source ne dit pas que l'un explique l'autre, si bien que la réécriture rass
 
 **Avant.** Cette solution s'appuie sur une architecture modulaire, permettant ainsi aux équipes de déployer rapidement, tout en garantissant une scalabilité optimale.
 
-**Après.** Cette solution repose sur une architecture modulaire qui accélère les déploiements et qui absorbe sans peine la montée en charge.
+**Après.** Cette solution repose sur une architecture modulaire qui accélère les déploiements et qui absorbe la montée en charge.
 
 ## 3. Relatives empilées
 
 **Avant.** Une plateforme qui permet aux équipes de collaborer, qui s'appuie sur une infrastructure cloud, et dont la promesse est de simplifier les workflows existants.
 
-**Après.** Une plateforme de collaboration en équipe, hébergée en ligne, qui simplifie les processus existants.
+**Après.** Une plateforme de collaboration en équipe, hébergée en ligne, qui promet de simplifier les processus existants.
 
 ## 4. Adjectifs intensifs vides
 
@@ -70,7 +70,7 @@ La source ne désigne personne, alors la réécriture garde un sujet de chose pl
 
 **Avant.** Cette solution est simple, intuitive et performante, permettant aux utilisateurs de gagner un temps précieux.
 
-**Après.** Cette solution, simple et rapide, fait gagner du temps à ses utilisateurs.
+**Après.** Cette solution, simple et performante, fait gagner du temps à ses utilisateurs.
 
 ## 11. Méta-commentaire et amorce rhétorique
 
@@ -96,7 +96,7 @@ La source annonce des raisons sans les donner, alors la réécriture garde la se
 
 **Avant.** L'utilisateur se voit proposer plusieurs options, lui permettant de personnaliser son expérience.
 
-**Après.** L'utilisateur choisit parmi plusieurs options pour personnaliser son expérience.
+**Après.** L'utilisateur peut choisir parmi plusieurs options pour personnaliser son expérience.
 
 ## 15. Clôture clichée
 
@@ -112,7 +112,7 @@ La source ne dit pas ce que la transition met en jeu, alors « majeur » tom
 
 **Après.** L'application traduit désormais les réunions en direct.
 
-Les trois phrases n'annoncent qu'une portée que la source ne décrit pas, alors ils tombent sans être remplacés par une formule aussi gonflée, et le fait reste seul.
+Les trois phrases n'annoncent qu'une portée que la source ne décrit pas, alors elles tombent sans être remplacées par une formule aussi gonflée, et le fait reste seul.
 
 ## 17. Voix passive cachant l'acteur
 
@@ -154,7 +154,7 @@ Les quatre phrases fusionnent sous un seul sujet, qui garde son nom au lieu de d
 
 **Avant.** Est-ce qu'il faut prévenir l'équipe avant la mise en production, et est-ce que cela peut attendre la prochaine itération ?
 
-**Après.** Faut-il prévenir l'équipe avant la mise en production, ou la question peut-elle attendre la prochaine itération ?
+**Après.** Faut-il prévenir l'équipe avant la mise en production, et cela peut-il attendre la prochaine itération ?
 
 ## 22. Excès du « que » subordonnant
 
