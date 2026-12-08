@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.5.1] - 2026-12-08
+
 ### Fixed
 
 - Example rewrites in both languages that stretched their source now keep to it: a promise stated as a fact, a property or an order of steps the source never gave, a question turned into a choice between two.
