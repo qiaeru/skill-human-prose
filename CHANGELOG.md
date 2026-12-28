@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-28
+
 ### Added
 
 - A rule against flattening: when a cliché carries the author's thesis, joke, or opinion, the edit keeps what it carries, and a cut closer is not replaced by another moral.
