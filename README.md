@@ -43,24 +43,18 @@ skill-human-prose/
         └── references/
             ├── en/
             │   ├── rules.md
-            │   ├── phrases.md
-            │   ├── structures.md
-            │   ├── examples.md
             │   └── ui-strings.md
             └── fr/
                 ├── rules.md
-                ├── tournures.md
-                ├── structures.md
                 ├── typographie.md
-                ├── interfaces.md
-                └── exemples.md
+                └── interfaces.md
 ```
 
-[SKILL.md](skills/writing-human-prose/SKILL.md) holds everything that doesn't depend on the language: the process, the output contract, voice and register, the weighing of tells, and the final read. It sends Claude to the rules file of the text's language, [en/rules.md](skills/writing-human-prose/references/en/rules.md) or [fr/rules.md](skills/writing-human-prose/references/fr/rules.md), which holds that language's default register, core rules, single-instance tells, and quick checks, and points to its catalogs and before-and-after examples. Each trigger loads the shared core and one language only. The French files are written in French, since their rules and examples are French.
+[SKILL.md](skills/writing-human-prose/SKILL.md) holds everything that doesn't depend on the language: how to edit without adding or flattening anything, how to draft, and what to deliver. It sends Claude to the rules file of the text's language, [en/rules.md](skills/writing-human-prose/references/en/rules.md) or [fr/rules.md](skills/writing-human-prose/references/fr/rules.md), which holds that language's default register, the tells to remove even once, the ones to thin only when they pile up, its conventions, and a few examples of edits gone wrong. Each trigger loads the shared core and one language only. The other files open when the text calls for them: interface strings in either language, and the finer points of French typography. The French files are written in French, since their rules and examples are French.
 
 The repository doubles as a Claude Code plugin named `writing-human-prose` and as its own plugin marketplace: `plugin.json` describes the plugin (the whole repository, with the skill under `skills/`), and `marketplace.json` lists it so Claude Code can install and update it straight from GitHub.
 
-On every push, every pull request, and once a week, the [validate.yml](.github/workflows/validate.yml) workflow checks the manifests (`plugin validate`), markdown hygiene (`markdownlint-cli2`), and the repository invariants in [validate.mjs](.github/scripts/validate.mjs): the skill frontmatter, relative links confined to the installable folder, the em dash and its spaced stand-ins anywhere, the loud AI vocabulary in English prose, French typography and a few French tells in the French references, contents lists aligned with their titles, numbered references to rules and examples that still exist, a size budget on the files loaded at every trigger, the plugin version aligned with the latest release, and the plugin description repeated in the marketplace. [normalize.mjs](.github/scripts/normalize.mjs) restores the French no-break spaces on the markdown files passed to it, since editing tools tend to flatten them.
+On every push, every pull request, and once a week, the [validate.yml](.github/workflows/validate.yml) workflow checks the manifests (`plugin validate`), markdown hygiene (`markdownlint-cli2`), and the repository invariants in [validate.mjs](.github/scripts/validate.mjs): the skill frontmatter, relative links confined to the installable folder, the em dash and its spaced stand-ins anywhere, the loud AI vocabulary in English prose, French typography and a few French tells in the French references, contents lists aligned with their titles, a size budget on the files loaded at every trigger, the plugin version aligned with the latest release, and the plugin description repeated in the marketplace. [normalize.mjs](.github/scripts/normalize.mjs) restores the French no-break spaces on the markdown files passed to it, since editing tools tend to flatten them.
 
 ## Installation
 
@@ -83,14 +77,14 @@ Copy the [skills/writing-human-prose/](skills/writing-human-prose/) folder into 
 
 ## Usage
 
-The skill triggers whenever you ask Claude to draft, edit, or review English or French text, including interface strings and locale files; Claude recognizes the request from the skill's `description`. You can also invoke it by name for a full pass (`/writing-human-prose:writing-human-prose`), which forces a rule-by-rule review against the reference catalogs.
+The skill triggers whenever you ask Claude to draft, edit, or review English or French text, including interface strings and locale files; Claude recognizes the request from the skill's `description`. You can also invoke it by name (`/writing-human-prose:writing-human-prose`).
 
 - Paste a few paragraphs of your own writing along with the text, and the skill matches that sample's register and keeps its habits, removing only the single-instance tells; when the sample itself uses one (an em dash, say), the note says so in one line and you can put it back.
 - Ask it to draft a text, and it delivers the text alone, with one line only if the request leaves out a fact the text needs.
 - Point it at a file, and it rewrites only the prose, leaving code, frontmatter, and link targets untouched. Called from another task (a commit message, a pull request description), it returns the final text alone.
 - Ask whether a text reads as AI-written, or to flag its tells without touching it, and it returns an audit: a numbered list of tells, each quoted, named, paired with a fix in a few words, and marked high or low priority, with no rewrite and no guess about who wrote it. You then pick the numbers to fix.
 
-A rewrite comes back with the count of quick checks still failing and a short note of what changed. The final read also asks four yes-or-no questions on the whole text (does it sound like a person who writes well in that language, would the author recognize it, does it pass read aloud, does every sentence earn its place), and a failing check or a "no" triggers one bounded rewrite. There is no score, since a model grading its own rewrite hands out eights and nines whatever the text.
+A rewrite comes back with a note of two or three sentences on what changed. The note names a fact the reader will need and the text leaves out, such as the time of an outage, and never guesses it. There is no score, since a model grading its own rewrite hands out eights and nines whatever the text.
 
 ## Quick test
 
@@ -102,7 +96,7 @@ Or, in French:
 
 > À noter que cette solution représente un véritable enjeu stratégique majeur, permettant ainsi aux équipes d'implémenter une démarche d'amélioration continue, tout en garantissant une scalabilité optimale. En effet, par ailleurs, il est important de souligner que ce n'est pas une simple mise à jour, c'est une refonte fondamentale. Cette solution est simple, intuitive et performante. La solution s'adapte. La solution répond aux besoins. Voyons cela ensemble. En définitive, la solution permet véritablement de réaliser des gains de productivité significatifs.
 
-If the skill is active, Claude rewrites the paragraph as connected sentences (by subordination in French), drops the loud vocabulary, the contrasts, and the closers, reports a count of failing checks at or near zero, and invents no figure or gain the paragraph never states. If the reply keeps the fragments, adds bullet points, or pads the rewrite with made-up numbers, the skill was not loaded. To test the audit, submit the same paragraph and ask whether it reads as AI-written.
+If the skill is active, Claude rewrites the paragraph as connected sentences, drops the loud vocabulary, the contrasts, and the closers, adds a short note, and invents no figure or gain the paragraph never states. If the reply keeps the fragments, adds bullet points, or pads the rewrite with made-up numbers, the skill was not loaded. To test the audit, submit the same paragraph and ask whether it reads as AI-written.
 
 ## Evaluations
 
@@ -112,7 +106,7 @@ The [evals/](evals/) folder holds twenty cases for `claude plugin eval`. Eight r
 npx -y @anthropic-ai/claude-code plugin eval . --runs 1 --ablation none --no-publish
 ```
 
-Add `--case 'en-*'` or `--case 'fr-*'` to run one language. The command reuses Claude Code's credentials, subscription or API key, so it needs no setup but draws on your usage quota, about $0.15 to $0.20 per case. Without `--ablation none` it replays each case without the plugin for comparison, which doubles the cost, and without `--no-publish` it publishes the report to claude.ai. Results land in `evals/results/`, which git ignores. A judge voting on a single run varies from one run to the next, so rerun a failing case before drawing conclusions. The evals stay out of CI, which has no credentials.
+Add `--case 'en-*'` or `--case 'fr-*'` to run one language. The command reuses Claude Code's credentials, subscription or API key, so it needs no setup but draws on your usage quota, about $0.10 to $0.15 per case with Opus 5.6. Without `--ablation none` it replays each case without the plugin for comparison, which doubles the cost, and without `--no-publish` it publishes the report to claude.ai. Results land in `evals/results/`, which git ignores. A judge voting on a single run varies from one run to the next, so rerun a failing case before drawing conclusions. The evals stay out of CI, which has no credentials.
 
 ## Limits
 

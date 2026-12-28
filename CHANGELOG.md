@@ -6,6 +6,25 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+
+- A rule against flattening: when a cliché carries the author's thesis, joke, or opinion, the edit keeps what it carries, and a cut closer is not replaced by another moral.
+- The note on an edited text can name a fact the reader needs in order to act and the text leaves out, such as the time of an outage.
+- Documentation gets reordered and put in direct address when it is stiff, and a draft carries the courtesies its genre expects, such as a brief apology when the writer is at fault.
+- A technical term used in its technical sense is left alone.
+- French: a comma alone no longer joins two independent clauses.
+
+### Changed
+
+- The skill is rewritten for recent models, which drop most AI clichés unprompted. It now targets what they get wrong while editing: adding, flattening, and overcorrecting. An English edit loads about 12,000 characters instead of 29,000, or up to 100,000 when it opened the catalogs.
+- An edit comes back with a note of two or three plain sentences, with no count of failing checks.
+- French asks for a link between sentences where the source holds one, no longer for subordination as a rule, and keeps documentation in plain sentences.
+
+### Removed
+
+- The catalogs of phrases and structures and the before-and-after example files, in both languages. The rules files keep the tells that still matter and three examples each.
+- Validator: the check on numbered rules and examples, which no longer exist.
+
 ## [1.5.1] - 2026-12-08
 
 ### Fixed

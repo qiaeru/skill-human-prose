@@ -1,6 +1,6 @@
 # Typographie et ponctuation françaises
 
-Détail des règles 13, 14 et 20 de rules.md, et de la ponctuation des listes de la règle 17.
+Détail des règles typographiques résumées dans rules.md.
 
 Sommaire, une section par famille, à retrouver par son titre :
 

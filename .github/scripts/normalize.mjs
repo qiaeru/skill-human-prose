@@ -1,5 +1,5 @@
-// Applies French rule 14 of the skill to the markdown files passed as
-// arguments: narrow no-break space (U+202F) before ";", "!", "?", "%", and
+// Applies the French no-break spaces the skill teaches to the markdown files
+// passed as arguments: narrow no-break space (U+202F) before ";", "!", "?", "%", and
 // the closing guillemet and after the opening one, regular no-break space
 // (U+00A0) before ":". Skips frontmatter, code blocks and spans, link
 // targets, URLs, and table separators. Idempotent, and paired with

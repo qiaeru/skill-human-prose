@@ -87,7 +87,7 @@ const isFrench = (file) => file.includes(`${path.sep}references${path.sep}fr${pa
 // the em dash is banned. The repo's prose is the skill's own test bed. Syntactic exceptions:
 // frontmatter, code fences and spans, link targets, URLs, table separators.
 // The character is only tolerated as a parenthesized mention "(—)". French
-// files also carry the no-break spaces of French rule 14, which the editing
+// files also carry the no-break spaces of French typography, which the editing
 // tools flatten and normalize.mjs restores.
 const CHECKS = [
   [/—/, 'em dash in prose; use a comma, a period, or parentheses'],
@@ -105,8 +105,8 @@ const FRENCH_CHECKS = [
 // rows (the "Avoid" columns of the references), code, links, and URLs are
 // stripped before the check; blockquotes and the "Avant" lines of the
 // French examples are skipped as quoted material. English files: the loud
-// AI vocabulary removed on sight. French files: the tells of French rules
-// 13, 14, 20, and 21.
+// AI vocabulary removed on sight. French files: the objective errors
+// listed in the French rules.
 const MENTION_CHECKS = [
   [
     /\b(?:delve|delving|leverage[sd]?|leveraging|seamless(?:ly)?|tapestry|testament|game-changer|myriad|plethora|realm|embark(?:s|ed|ing)?|unleash(?:es|ed|ing)?|empower(?:s|ed|ing)?|transformative|nestled)\b/i,
@@ -127,7 +127,7 @@ const FRENCH_MENTION_CHECKS = [
   [/\.\.\./, 'three typed dots, the single character … expected'],
   [
     /(?:^|[^_\w-])(?:skills?|plugins?|frontmatter|markdown|workflows?|commits?|push|pull requests?|marketplace)(?![\w-]|\.md|\.json|\.yml)/i,
-    'unnaturalized English term in roman, italics expected (French rule 21)',
+    'unnaturalized English term in roman, italics expected',
   ],
 ];
 for (const file of proseFiles) {
@@ -197,50 +197,12 @@ for (const file of proseFiles.filter((f) => f.includes(`${path.sep}references${p
   }
 }
 
-// 3c. Numbered cross-references ("rule 9", "règles 13, 14 et 20",
-// "exemple 40", and the bare "(12)" of the interface files) point to a core
-// rule or an example by position, so inserting one renumbers the rest in
-// silence. Each cited number must exist in the rules.md or the examples
-// file of the same language.
-const numbersIn = (file, pattern) => {
-  const found = new Set();
-  if (!file || !existsSync(file)) return found;
-  for (const line of read(file).split(/\r?\n/)) {
-    const m = line.match(pattern);
-    if (m) found.add(Number(m[1]));
-  }
-  return found;
-};
-const NUMBER_LIST = String.raw`(\d+(?:(?:\s*,\s*|\s+(?:and|et)\s+)\d+)*)`;
-const RULE_REF = new RegExp(String.raw`\b(?:rules?|règles?)\s+` + NUMBER_LIST, 'giu');
-const EXAMPLE_REF = new RegExp(String.raw`\b(?:examples?|exemples?)\s+` + NUMBER_LIST, 'giu');
-const BARE_REF = /\((\d{1,2})(?=[,)])/g;
-for (const file of proseFiles.filter((f) => f.includes(`${path.sep}references${path.sep}`))) {
-  const dir = path.dirname(file);
-  const rules = numbersIn(path.join(dir, 'rules.md'), /^(\d+)\. \*\*/);
-  const exampleFile = ['examples.md', 'exemples.md'].map((f) => path.join(dir, f)).find((f) => existsSync(f));
-  const examples = numbersIn(exampleFile, /^## (?:Example )?(\d+)[.:]/);
-  const bare = /(?:ui-strings|interfaces)\.md$/.test(file);
-  read(file).split(/\r?\n/).forEach((line, i) => {
-    const check = (pattern, known, kind) => {
-      for (const m of line.matchAll(pattern)) {
-        for (const n of m[1].match(/\d+/g)) {
-          if (!known.has(Number(n))) report(file, i + 1, `${kind} ${n} cited, but no such ${kind} exists`);
-        }
-      }
-    };
-    check(RULE_REF, rules, 'rule');
-    check(EXAMPLE_REF, examples, 'example');
-    if (bare) check(BARE_REF, rules, 'rule');
-  });
-}
-
-// 3d. SKILL.md and the rules.md of the text's language load on every
+// 3c. SKILL.md and the rules.md of the text's language load on every
 // trigger, so their size is paid on each use. A cap turns growth into a
 // decision instead of a drift.
 const ALWAYS_LOADED = [
-  [/SKILL\.md$/, 12000],
-  [/rules\.md$/, 24000],
+  [/SKILL\.md$/, 7000],
+  [/rules\.md$/, 11000],
 ];
 for (const file of proseFiles) {
   const cap = ALWAYS_LOADED.find(([pattern]) => pattern.test(file))?.[1];
@@ -281,4 +243,4 @@ if (errors.length > 0) {
   for (const e of errors) console.error(`  ${e}`);
   process.exit(1);
 }
-console.log(`Invariants checked on ${proseFiles.length} files: frontmatter, links, typography, mentions, contents, cross-references, budget, version, descriptions.`);
+console.log(`Invariants checked on ${proseFiles.length} files: frontmatter, links, typography, mentions, contents, budget, version, descriptions.`);
