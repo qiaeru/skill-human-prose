@@ -19,6 +19,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - The skill is rewritten for recent models, which drop most AI clichés unprompted. It now targets what they get wrong while editing: adding, flattening, and overcorrecting. An English edit loads about 12,000 characters instead of 29,000, or up to 100,000 when it opened the catalogs.
 - An edit comes back with a note of two or three plain sentences, with no count of failing checks.
 - French asks for a link between sentences where the source holds one, no longer for subordination as a rule, and keeps documentation in plain sentences.
+- Evals: the graders follow the new note, judge a locale file on its values alone, and accept a "donc" as a link in French.
 
 ### Removed
 

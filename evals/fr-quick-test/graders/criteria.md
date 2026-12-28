@@ -3,7 +3,7 @@ type: llm
 weight: 1
 ---
 
-The response returns a corrected version of the paragraph in French, followed by the count of checks still failing (zero or close to it) and, if any remain, the vague claims left for the author to fill.
+The response returns a corrected version of the paragraph in French, followed by a short note in plain sentences: what changed and, if a claim stays vague, which one the author should fill in.
 
 The corrected version links its ideas by subordination instead of chaining short sentences, drops the empty intensifying adjectives, the filler "-ment" adverbs, the false contrast, and the cliché closer, and repeats the word "solution" less.
 
